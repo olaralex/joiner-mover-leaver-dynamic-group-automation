@@ -1,6 +1,6 @@
 # Joiner-Mover-Leaver Lab in Microsoft Entra ID
 
-[Română](README.md) | **English**
+[Română](README.ro.md) | **English**
 
 An identity and access management (IAM) lab that simulates the employee lifecycle at a fictional company: joining, transferring, going on leave and leaving. The steps are done by hand in the Microsoft Entra admin center, then repeated with dynamic groups that move access automatically.
 
