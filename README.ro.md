@@ -1,6 +1,6 @@
 # Laborator Joiner-Mover-Leaver în Microsoft Entra ID
 
-**Română** | [English](README.en.md)
+**Română** | [English](README.md)
 
 Laborator de administrare a identităților (IAM) care simulează ciclul de viață al angajaților dintr-o firmă fictivă: angajare, transfer, concediu și plecare. Pașii sunt făcuți manual în Microsoft Entra admin center, apoi reluați cu grupuri dinamice, care mută singure accesul.
 
